@@ -250,5 +250,5 @@ python main.py
 
 ## 项目代码获取
 
-**项目代码与完整资料：**[火焰烟雾检测识别系统](https://smallerkong.com/?utm_source=github&utm_medium=article&utm_campaign=listing-yolo-fire-smoke-detection-pyqt5-20260830-v1#project/yolo-fire-smoke-detection-pyqt5)
+**项目代码与完整资料：**[火焰烟雾检测识别系统](https://smallerkong.com/s/gh-yolo-fire-sm-118b32)
 
